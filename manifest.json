@@ -1,0 +1,18 @@
+{
+  "name": "From Code to Cure – The Evolution of Medicine",
+  "short_name": "Code to Cure",
+  "description": "Where Artificial Intelligence Meets Medical Science — interactive educational platform covering medical history, diseases, 3D proteins, FDA medicine labels, clinical trials, and drug discovery.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#071324",
+  "theme_color": "#071324",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
